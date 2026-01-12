@@ -18,14 +18,18 @@
   border-radius: 5px;
   background-color: #469165;
   color: white;
+  cursor: pointer;
 }
 
-
+.blue{
+  color: #469165;
+}
 
 
 header{
   background-color: #d0c7c7;
   padding-top: 16px;
+  /* vertical-align: middle; */
 
 }
 nav{
@@ -49,4 +53,234 @@ nav ul a{
   font-weight: medium;
   text-decoration: none;
   color: #000000;
+}
+
+#banner{
+  /* border: 5px solid black; */
+  background: url(../assets/hero-bg.png);
+  background-repeat: no-repeat;
+  /* width: 1160px; */
+  padding: 116px 120px 116px;
+  vertical-align: middle;
+  background-position: center;
+}
+
+.banner-content p{
+  font-size: 16px;
+  font-weight: medium;
+  color: #469165;
+  margin-bottom: 16px;
+  /* background-color: wheat; */
+  /* border-radius: 5px; */
+}
+
+
+.banner-content, .banner-text, .banner-btn{
+  text-align: center;
+
+}
+
+
+.banner-content h1{
+  font-size: 72px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+  .banner-text p{
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+  margin-bottom: 32px;
+  text-align: center;
+  width: 1360px;
+}
+.banner-heading{
+  text-align: center;
+}
+.banner-line{
+  text-align: center;
+}
+
+.banner-btn{
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.banner-btn .btn2{
+  padding: 16px 42px;
+}
+
+#stc{
+  padding-top: 60px;
+  margin: 0 auto;
+  max-width: 1360px;
+  justify-content: center;
+}
+
+.stc-container{
+  text-align: center;
+  background-color: #f7f6f7;
+
+}
+
+.stc-text h1{
+  font-size: 48px;
+  font-weight: bold;
+  color: #001931;
+  margin-bottom: 16px;
+}
+
+.stc-text p{
+  font-size: 16px;
+  line-height: 20px;
+  color: #4f4f4f;
+  margin-bottom: 44px;
+}
+
+.card-box{
+  display: flex;
+  gap: 24px;
+  justify-content: space-around;
+  box-shadow: #00060a 44px;
+}
+.card{
+  width: 322px;
+border: 1px solid red;
+padding-top: 55px;
+ ;
+}
+
+
+.card img{
+  margin-bottom: 16px;
+  /* border: #000000; */
+  background-color: red;
+  width: 60px;
+  
+}
+
+.card h2{
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+.card p {
+  font: size 16px;
+  line-height: 20px;
+  margin-bottom: 21px;
+   ;
+}
+
+.brain{
+  padding-top: 120px;
+}
+
+.brain-container{
+display: flex;
+align-items: center;
+width: 1360px;
+margin: 0 auto;
+gap: 60px;
+width: 1360px;
+}
+
+
+.brain-content .brain-heading{
+  font-size: 16px;
+  margin-bottom: 16px;
+  font-weight: 400;
+  color: #30b868;
+}
+
+.brain-content{
+  width: 720px;
+}
+
+.brain-content .brain-h1{
+font-size: 48px ;
+font-weight: bold ;
+margin-bottom: 16px; 
+}
+
+.brain-content .brain-p{
+  font-size: 16px;
+  line-height: 20px;
+  max-width: 700px;
+  text-align: left;
+  margin-bottom: 40px;
+  color: #4f4f4f;
+}
+
+.crt {
+  margin-bottom: 16px;
+}
+
+
+#ready{
+  padding-top: 120px;
+  width: 1600px;
+}
+
+.ready-container{
+  width: 1360px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #f7f6f7;
+}
+
+.ready-container .ready-div h1{
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #001931;
+}
+.ready-container .ready-div p{
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 24px;
+}
+
+.ready-container .ready-text{
+  margin: 16px auto 80px;
+  width: 1280px;
+}
+
+footer{
+  padding-top: 120px;
+  width: 1600px;
+}
+.footer-container{
+  width: 1600px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #001931;
+}
+.footer-container .footer-nav{
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 80px;
+  /* margin-top: 120px; */
+  padding-top: 120px ;
+}
+.footer-end{
+  padding-bottom: 30px;
+  color: white;
+}
+
+.footer-container .footer-nav ul {
+  list-style-type: none;
+  background-color: #30b868;
+}
+
+.footer-container .footer-nav p{
+  color: white;
+}
+
+hr{
+  margin: 20px auto 20px;
+  width: 1360px;
 }
