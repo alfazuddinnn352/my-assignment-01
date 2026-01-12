@@ -24,14 +24,19 @@
 .blue{
   color: #469165;
 }
+.banner-heading .white{
+  /* color: white; */
+}
 
 
 header{
   background-color: #d0c7c7;
   padding-top: 16px;
+  /* text-align: center; */
   /* vertical-align: middle; */
 
 }
+
 nav{
   width: 85%;
   max-width: 1360px;
@@ -63,6 +68,7 @@ nav ul a{
   padding: 116px 120px 116px;
   vertical-align: middle;
   background-position: center;
+  /* text-align: center; */
 }
 
 .banner-content p{
@@ -99,9 +105,11 @@ nav ul a{
 }
 .banner-heading{
   text-align: center;
+  font-size: 42px;
 }
 .banner-line{
   text-align: center;
+  margin: 0 auto;
 }
 
 .banner-btn{
@@ -283,4 +291,22 @@ footer{
 hr{
   margin: 20px auto 20px;
   width: 1360px;
+}
+
+.fb{
+  width: 20px;
+  height: 20px;
+}
+.banner-content .banner-line {
+  background-color: white;
+  width: 229px;
+  /* text-align: center; */
+  justify-content: center;
+  border-radius: 20px;
+}
+
+.logo a{
+  margin-right: 20px;
+  width: 20px;
+  
 }
